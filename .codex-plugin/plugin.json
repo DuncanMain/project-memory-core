@@ -1,0 +1,41 @@
+{
+  "name": "project-memory-core",
+  "version": "1.0.0",
+  "description": "Curate portable, durable project knowledge in an Obsidian-compatible Markdown vault.",
+  "author": {
+    "name": "Duncan Main",
+    "url": "https://github.com/DuncanMain"
+  },
+  "license": "MIT",
+  "homepage": "https://duncanmain.github.io/project-memory-core/",
+  "repository": "https://github.com/DuncanMain/project-memory-core",
+  "keywords": [
+    "project-memory",
+    "obsidian",
+    "knowledge-management",
+    "documentation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Project Memory Core",
+    "shortDescription": "Turn project work into durable Markdown knowledge.",
+    "longDescription": "Creates or connects an Obsidian-compatible vault, ranks explainable context, links decisions to code, detects drift, maps coverage, supports explicit team review, exports portable project snapshots, and promotes approved knowledge into Markdown.",
+    "developerName": "Duncan Main",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "brandColor": "#5966D9",
+    "websiteURL": "https://duncanmain.github.io/project-memory-core/",
+    "privacyPolicyURL": "https://duncanmain.github.io/project-memory-core/privacy.html",
+    "termsOfServiceURL": "https://duncanmain.github.io/project-memory-core/terms.html",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Set up Project Memory for this repository.",
+      "Save this decision as durable project knowledge.",
+      "Wrap up this work and propose durable updates."
+    ]
+  }
+}

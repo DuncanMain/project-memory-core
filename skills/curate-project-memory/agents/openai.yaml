@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Memory"
+  short_description: "Curate portable project knowledge in Markdown"
+  default_prompt: "Use $curate-project-memory to set up durable project notes for this repository."
