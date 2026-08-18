@@ -1,19 +1,93 @@
-# Project Memory Core
+<p align="center">
+  <img src="assets/logo.svg" alt="PMC" width="128" />
+</p>
 
-Project Memory Core turns project work into reviewed, durable knowledge stored as portable Markdown in an Obsidian-compatible vault.
+<h1 align="center">Give Codex a memory it can use</h1>
 
-It can create or connect a vault, register repositories with stable project identities, maintain project and current-state notes, curate decisions and constraints, build explainable context packs, detect drift, generate health reports, map knowledge coverage, support team review, and export portable project snapshots.
+<p align="center"><strong>Stop explaining the same project in every task.</strong></p>
 
-## Privacy
+<p align="center">PMC turns approved project knowledge into private, portable Markdown inside your Obsidian vault.</p>
 
-The public Core edition is local-first. It has no telemetry, account, external service, MCP server, automatic hooks, or raw-transcript capture. It does not upload vault content. Machine-specific repository and vault paths remain in local configuration and are not stored in durable notes.
+---
 
-See the [documentation](docs/index.md), [privacy policy](docs/privacy.md), [terms](docs/terms.md), and [support information](docs/support.md).
+## The problem PMC solves
 
-## Installation
+Yesterday's Codex task learned why an architecture was chosen, which requirement cannot change, what failed in production, and what should happen next. A new task usually starts without that context.
 
-Install Project Memory Core from the OpenAI Plugins Directory after publication. For local development, add this repository as a local Codex marketplace plugin.
+PMC gives the project a trustworthy place to restart.
 
-## Licence
+| Without PMC | With PMC |
+|---|---|
+| Re-explain the project repeatedly | Start from a focused Project Home |
+| Decisions disappear into old chats | Preserve decisions with rationale and evidence |
+| Notes drift away from the code | Surface stale or contradictory knowledge |
+| Documentation becomes an unstructured dump | Save only reviewed, durable information |
+| Knowledge is trapped in one product | Keep ordinary Markdown you own |
 
-MIT. See [LICENSE](LICENSE).
+## Your first useful result takes one prompt
+
+> **@PMC set up lasting memory for this project in my Obsidian vault**
+
+PMC guides you through creating or connecting a vault, registers the repository, builds a polished `Project Home.md`, and offers to scan the codebase. The scan can capture:
+
+- what the project does;
+- how the repository is organised;
+- important run, test, and build commands;
+- current status and next actions;
+- verified constraints, decisions, discoveries, and procedures.
+
+No terminal commands or configuration syntax are required.
+
+## Work naturally
+
+Use plain requests rather than memorising a command language:
+
+```text
+@PMC remember this
+@PMC remember the decision we just made
+@PMC update the project status
+@PMC what do we already know about authentication?
+@PMC wrap up this task
+@PMC check this project's memory
+```
+
+During normal work, PMC notices information likely to matter later and asks one clear question before promoting it:
+
+> **This will matter in future tasks. Add it to the project's Obsidian vault?**
+
+## A useful Obsidian front door
+
+Every configured project receives a scannable Project Home with status, current focus, commands, decisions, risks, next actions, and links to deeper notes. Focused templates cover:
+
+- decisions;
+- constraints;
+- discoveries;
+- procedures;
+- debugging lessons;
+- current state and handoffs.
+
+## Keep the memory trustworthy
+
+Ask PMC to check the project's memory. It can find broken links, overdue reviews, contradictory decisions, stale status, missing setup knowledge, completed actions still shown as active, and important repository changes not reflected in the vault.
+
+Semantic changes are proposed for review rather than silently rewritten.
+
+## Private by design
+
+- Local Markdown only.
+- No PMC account.
+- No developer server or telemetry.
+- No raw transcript capture.
+- No Obsidian community plugin required.
+- No durable write without user intent or approval.
+- Easy to inspect, edit, sync, version, export, or delete.
+
+## Start here
+
+- [Quickstart](docs/quickstart.md)
+- [Complete user guide](docs/user-guide.md)
+- [Automatic orientation](docs/automatic-orientation.md)
+- [Privacy](docs/privacy.md)
+- [Support](docs/support.md)
+
+PMC is MIT licensed. See [LICENSE](LICENSE).

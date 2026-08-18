@@ -80,7 +80,8 @@ Project Memory can optionally apply a lightweight profile—software, research, 
 
 Project Memory starts with only what is useful:
 
-- `Project.md`: purpose, workstreams, important decisions, and key references.
+- `Project Home.md`: a polished, scannable front door with status, commands, decisions, risks, and next actions.
+- `Project.md`: a compact compatibility index for project purpose, workstreams, decisions, and references.
 - `Current State.md`: concise status, priorities, blockers, and next actions.
 - `Decisions/`: accepted choices with context, rationale, and consequences.
 - `Inbox/Promotion Inbox.md`: proposed changes awaiting review; its contents are not yet durable truth.
@@ -88,6 +89,8 @@ Project Memory starts with only what is useful:
 - `Dashboards/`: optional Obsidian Bases views for decisions, current work, and knowledge needing attention.
 
 Plans, investigations, procedures, or reference folders are created only when needed.
+
+Focused templates are available for decisions, constraints, discoveries, procedures, and debugging lessons. PMC creates these only when there is durable content to record.
 
 ## What gets saved
 
@@ -99,7 +102,7 @@ Before updating unmarked knowledge, Project Memory records a compact proposal in
 
 ## Context packs
 
-At the beginning of a task, Project Memory reads `Project.md` and `Current State.md`, then selects only notes relevant to the requested work. Selection uses links, status, workstreams, repository-relative code references, and recency. Codex briefly explains why it loaded each additional note instead of placing the entire vault in context.
+At the beginning of a task, PMC reads `Project Home.md`, `Project.md`, and `Current State.md`, then selects only notes relevant to the requested work. Selection uses links, status, workstreams, repository-relative code references, and recency. Codex briefly explains why it loaded each additional note instead of placing the entire vault in context.
 
 The ranking runs locally and is intentionally inspectable. It is a retrieval aid rather than an authority: Codex reads the selected notes and verifies their status before acting. Superseded, deprecated, and rejected notes are excluded unless historical context is explicitly needed.
 
@@ -210,6 +213,17 @@ Markers are optional natural-language shortcuts:
 
 Equivalent natural language works; exact punctuation is unnecessary.
 
+The simplest requests are often best:
+
+```text
+@PMC remember this
+@PMC remember the decision we just made
+@PMC update the project status
+@PMC what do we already know about authentication?
+@PMC wrap up this task
+@PMC check this project's memory
+```
+
 ## Resume work
 
 With automatic orientation enabled, future tasks read the minimal current context automatically. Without it, use:
@@ -218,7 +232,7 @@ With automatic orientation enabled, future tasks read the minimal current contex
 Resume this project from Project Memory.
 ```
 
-Project Memory reads the project landing page and current state first, follows only relevant links, and flags stale or contradictory information.
+PMC reads `Project Home.md`, the compact project index, and current state first, follows only relevant links, and flags stale or contradictory information.
 
 ## Backups and synchronization
 

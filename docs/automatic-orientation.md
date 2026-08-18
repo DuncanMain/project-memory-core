@@ -14,7 +14,7 @@ Primary code folder
     -> stable Project Memory ID
     -> machine-local path mapping
     -> attached secondary vault folder
-    -> Project.md + Current State.md
+    -> Project Home.md + Project.md + Current State.md
 ```
 
 The repository contains only the stable project ID. Absolute code and vault paths remain in machine-local configuration.
@@ -38,7 +38,7 @@ Ask Project Memory to use the attached vault automatically for future chats. Aft
 The block instructs Codex to:
 
 - resolve the stable project ID;
-- read `Project.md` and `Current State.md` before substantive work;
+- read `Project Home.md`, `Project.md`, and `Current State.md` before substantive work;
 - follow only links relevant to the current task;
 - flag stale or conflicting notes;
 - continue safely and report when the vault is unavailable.

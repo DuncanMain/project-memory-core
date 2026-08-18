@@ -65,7 +65,7 @@ def main() -> int:
         title_match = HEADING.search(text)
         title = title_match.group(1).strip() if title_match else path.stem
 
-        if path.name.casefold() in {"project.md", "current state.md"}:
+        if path.name.casefold() in {"project home.md", "project.md", "current state.md"}:
             foundational.append({"file": relative, "title": title, "reason": "foundational project context"})
             continue
         if status in EXCLUDED and not args.include_history:

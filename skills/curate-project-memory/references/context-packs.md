@@ -18,7 +18,7 @@ It penalizes rejected, deprecated, and superseded notes. Ranking is a retrieval 
 
 ## Selection order
 
-1. Load `Project.md` and `Current State.md` for the stable project ID.
+1. Load `Project Home.md`, `Project.md`, and `Current State.md` for the stable project ID.
 2. Extract task terms, named components, workstreams, and repository-relative file paths.
 3. Follow direct links and backlinks that match those signals.
 4. Prefer accepted, active, confirmed, and recently reviewed notes.

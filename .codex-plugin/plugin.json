@@ -1,7 +1,7 @@
 {
   "name": "project-memory-core",
-  "version": "1.0.0",
-  "description": "Curate portable, durable project knowledge in an Obsidian-compatible Markdown vault.",
+  "version": "1.1.0",
+  "description": "Give Codex lasting project context in an Obsidian vault you control.",
   "author": {
     "name": "Duncan Main",
     "url": "https://github.com/DuncanMain"
@@ -17,9 +17,9 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Project Memory Core",
-    "shortDescription": "Turn project work into durable Markdown knowledge.",
-    "longDescription": "Creates or connects an Obsidian-compatible vault, ranks explainable context, links decisions to code, detects drift, maps coverage, supports explicit team review, exports portable project snapshots, and promotes approved knowledge into Markdown.",
+    "displayName": "PMC",
+    "shortDescription": "Give Codex lasting context",
+    "longDescription": "Stop explaining the same project to Codex in every task. PMC creates a clear home for your project in Obsidian, captures approved decisions and discoveries, prepares handoffs, recalls relevant context, and checks whether your notes have gone stale. Setup is conversational, every durable write stays under your control, and your knowledge remains private local Markdown—with no account, telemetry, raw transcript capture, or developer server.",
     "developerName": "Duncan Main",
     "category": "Productivity",
     "capabilities": [
@@ -33,9 +33,9 @@
     "composerIcon": "./assets/icon.svg",
     "logo": "./assets/logo.svg",
     "defaultPrompt": [
-      "Set up Project Memory for this repository.",
-      "Save this decision as durable project knowledge.",
-      "Wrap up this work and propose durable updates."
+      "Set up lasting memory for this project in my Obsidian vault.",
+      "Remember the decisions from this task.",
+      "Check whether this project's Obsidian notes are out of date."
     ]
   }
 }

@@ -6,7 +6,7 @@ title: Daily Project Memory Workflow
 
 ## Start work
 
-Open a new task inside the configured Codex local project. With automatic orientation enabled, Codex reads the project landing page and current state, then runs the local ranker to create a small task-relevant context pack before substantive work. It explains why additional notes were selected.
+Open a new task inside the configured Codex local project. With automatic orientation enabled, Codex reads `Project Home.md`, the compact project index, and current state, then creates a small task-relevant context pack before substantive work. It explains why additional notes were selected.
 
 If context cannot be loaded, Codex should say so rather than silently pretending the vault was read.
 
@@ -21,6 +21,8 @@ Session only: This benchmark used synthetic data.
 ```
 
 Project Memory should not interrupt every discussion with note-taking questions.
+
+Natural requests such as `@PMC remember this`, `@PMC update the project status`, and `@PMC what do we already know about deployment?` work without special syntax.
 
 When a task names or changes a source file, Project Memory checks for decisions linked through repository-relative code paths. On a feature branch, implementation-derived candidates remain branch-scoped until merge or release evidence exists.
 

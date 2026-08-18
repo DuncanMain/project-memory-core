@@ -10,6 +10,8 @@ Effective date: 5 August 2026
 
 Project Memory is a local-first, skills-only Codex plugin. The developer does not operate a server for the plugin and does not receive, collect, store, sell, or share users' prompts, code, vault content, configuration, project notes, or session summaries.
 
+There is no PMC account, developer telemetry, analytics service, advertising identifier, or remote licence check in the free public plugin.
+
 ## Local data processed
 
 At the user's request, Codex may read or write files in folders the user selects, including:

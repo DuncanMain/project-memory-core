@@ -10,6 +10,8 @@ coverage_areas: []
 
 # {{project_name}}
 
+Human-friendly overview: [[Project Home]]
+
 ## Purpose
 
 ## Current state
@@ -24,6 +26,7 @@ See [[Current State]].
 
 ## Knowledge maintenance
 
+- [[Project Home]]
 - [[Handoff]]
 - [[Inbox/Promotion Inbox]]
 - [[Dashboards/Knowledge Health.base]]

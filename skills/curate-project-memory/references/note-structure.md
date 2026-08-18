@@ -6,6 +6,7 @@ Use ordinary Markdown, YAML frontmatter, and Obsidian links. Do not require comm
 
 ```text
 Project.md
+Project Home.md
 Current State.md
 Decisions/
 Inbox/Promotion Inbox.md
@@ -20,7 +21,7 @@ Add `Plans`, `Investigations`, `Reference`, or workstream folders only when usef
 
 ### Project landing page
 
-Copy `assets/project-note.md` and replace its tokens.
+Copy `assets/project-home.md` for the polished human-facing front door. Copy `assets/project-note.md` as the compact compatibility index used by existing workflows. Replace tokens with verified information and remove unknown rows rather than leaving raw placeholders.
 
 ### Current state
 
@@ -29,6 +30,10 @@ Copy `assets/current-state.md`. Keep it concise and current; move lasting ration
 ### Decision
 
 Copy `assets/decision.md`. Use existing ADR numbering when present; otherwise use a descriptive filename.
+
+### Constraints, discoveries, procedures, and debugging lessons
+
+Use `assets/constraint.md`, `assets/discovery.md`, `assets/procedure.md`, or `assets/debugging-lesson.md`. Create one focused note only when the information is durable and useful; do not create empty category folders during setup.
 
 ### Promotion inbox
 

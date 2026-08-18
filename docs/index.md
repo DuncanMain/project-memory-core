@@ -1,26 +1,62 @@
 ---
-title: Project Memory
+title: PMC — Give Codex lasting project context
 ---
 
-# Project Memory
+<p align="center">
+  <img src="../assets/logo.svg" alt="PMC" width="128" />
+</p>
 
-Project Memory is a local-first Codex plugin that turns project work into durable, portable Markdown knowledge.
+# Stop explaining the same project to Codex
 
-It can create or connect an Obsidian-compatible vault, map local repositories to stable project identities, and curate reviewed decisions, constraints, discoveries, plans, procedures, and current state.
+PMC gives Codex a memory it can use across tasks—stored as private, portable Markdown inside your project's Obsidian vault.
 
-## Local by design
+> **Set up lasting memory for this project in my Obsidian vault.**
 
-The public plugin has no external server, account, authentication, analytics, or telemetry. It works through Codex's normal local file permissions. Complete raw chat transcripts are not requested or captured.
+That single prompt starts a guided setup, creates a useful Project Home, and offers to scan the repository for the context future work will need.
 
-## Documentation
+![How PMC works](assets/pmc-flow.svg)
+
+## Before and after
+
+| Before PMC | After PMC |
+|---|---|
+| Every new task starts cold | Codex starts from a concise current state |
+| Decisions live in old conversations | Rationale and evidence remain searchable |
+| Nobody knows whether notes are current | PMC checks for drift and contradictions |
+| Context is locked in a tool | Knowledge stays in Markdown you control |
+
+## What PMC remembers
+
+- Project purpose, structure, and important commands
+- Accepted decisions and their rationale
+- Non-negotiable constraints
+- Verified discoveries and debugging lessons
+- Reusable procedures
+- Current status, risks, blockers, and next actions
+
+## It fits normal conversation
+
+```text
+@PMC remember this
+@PMC update the project status
+@PMC what do we already know about deployment?
+@PMC wrap up this task
+@PMC check this project's memory
+```
+
+PMC can notice durable knowledge without interrupting every edit. Before promoting it, PMC tells you exactly what it wants to record and asks for approval.
+
+## Local, private, and portable
+
+PMC has no developer server, account, telemetry, analytics, or raw transcript capture. It uses Codex's normal local file permissions. Obsidian is the interface; ordinary Markdown is the durable format.
+
+## Get started
 
 - [Quickstart](quickstart.md)
+- [Guide: persistent Codex project context](guides/persistent-codex-memory.md)
 - [Complete user guide](user-guide.md)
-- [Automatic project orientation](automatic-orientation.md)
 - [Daily workflow](daily-workflow.md)
-- [Obsidian companion](obsidian-companion.md)
-- [Advanced local edition](advanced-local-edition.md)
-- [Troubleshooting](troubleshooting.md)
+- [Automatic orientation](automatic-orientation.md)
 - [Privacy](privacy.md)
-- [Terms](terms.md)
+- [Troubleshooting](troubleshooting.md)
 - [Support](support.md)
